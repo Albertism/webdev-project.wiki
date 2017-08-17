@@ -1,2 +1,2 @@
 # UML Class Diagram
-![OverHub Class Diagram](http://imgur.com/a/4k9l8)
+![OverHub Class Diagram](http://i.imgur.com/EVoinYV.png)
