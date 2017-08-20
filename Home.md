@@ -15,6 +15,7 @@ Potential human users can be categorized into at least 3 classes.
 
 ### Coach
 Those with a competitive ranking ("SR") over a certain threshold ("Grandmaster rank" or "Top 500 in region"), as determined by Blizzard API. They are a credible source of instruction, advice, and individual feedback. Coaches make up less than 1% of the Overwatch playerbase. 
+
 Goals:
 - Gain views on their own submitted content (Instructional Posts). 
 - Gain "reputation" and credibility by having their YouTube content, websites, or guides up-voted by others. 
