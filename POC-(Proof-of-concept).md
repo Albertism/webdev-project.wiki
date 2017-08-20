@@ -1,5 +1,7 @@
 In http://localhost:3000/project/index.html#!/test, I created a page that allows users to search other users' profiles, using an overwatch API.
 
+If you have a BattleTag with Overwatch stats, you can enter your own to see your stats. If not, you can check out the developers stats: Alblanca#1581 or Tsundere#12164. 
+
 API: https://github.com/SunDwarf/OWAPI/blob/master/api.md
 
 API's GET request only currently uses one method, but there exists many methods that can fetch everything about a given User.
