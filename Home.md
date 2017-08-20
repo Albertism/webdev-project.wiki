@@ -22,7 +22,7 @@ Goals:
 - Build their own skills by watching others' play and commenting on Feedback Posts. 
 
 Relationships:
-- Coaches can "endorse" a user or post. 
+- Coaches can "endorse" a user or post. This lets regular members and users know that advice is considered "helpful" by someone with a very high ranking.
 - Coaches can give feedback to members by using comments (a domain object) or votes (a domain object).
 - Coaches can up vote or down vote the Instructional Posts of other coaches or members. 
 
