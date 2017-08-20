@@ -14,13 +14,14 @@ Players need a single resource that can be used to learn how to play the game, w
 Potential human users can be categorized into at least 3 classes. 
 
 ### Coach
-Those with a competitive ranking ("SR") over a certain threshold, as determined by Blizzard API. They are a credible source of instruction, advice, and individual feedback. 
+Those with a competitive ranking ("SR") over a certain threshold ("Grandmaster rank" or "Top 500 in region"), as determined by Blizzard API. They are a credible source of instruction, advice, and individual feedback. Coaches make up less than 1% of the Overwatch playerbase. 
 Goals:
 - Gain views on their own submitted content (Instructional Posts). 
 - Gain "reputation" and credibility by having their YouTube content, websites, or guides up-voted by others. 
 - Build their own skills by watching others' play and commenting on Feedback Posts. 
 
 Relationships:
+- Coaches can "endorse" a user or post. 
 - Coaches can give feedback to members by using comments (a domain object) or votes (a domain object).
 - Coaches can up vote or down vote the Instructional Posts of other coaches or members. 
 
