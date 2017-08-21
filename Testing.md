@@ -15,7 +15,7 @@
 * under "Bob's Posts", profile will list all domain objects created by bob.
 5. user views all other users related to a user
 * navigate to any user's profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
-* under "Bob's Posts", profile will list bob's favorited users.
+* under "Bob's Favorite Users", profile will list bob's favorited users.
 6. user related to domain object
 * login as any user, ie bob/bob
 * navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
