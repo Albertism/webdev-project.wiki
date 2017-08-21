@@ -12,7 +12,7 @@
 * click any post that came up from step 2
 4. user viewing all domain objects related to a user
 * navigate to any user's profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
-* under "Bob's Posts", profile will list all domain objects created by bob.
+* under "Bob's Posts", profile will list all post domain objects created by bob.
 5. user views all other users related to a user
 * navigate to any user's profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
 * under "Bob's Favorite Users", profile will list bob's favorited users.
