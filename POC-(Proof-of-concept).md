@@ -8,6 +8,6 @@ API's GET request only currently uses one method, but there exists many methods 
 
 This data can be used for us to cross-check Blizzard's authentication API, to validate certain Users' ranks and certify them as Coaches.
 
-For our current design, we are currently only using Rank stats and competitive score records to validate a user's rank, however since this API also brings a lot of different stats about a User, we might possibly implement more rich features that utilizes them.
+For our current design, we are currently only using Rank stats and competitive score records to validate a user's rank and display their most played hero as their profile icon. However, since this API also brings a lot of different stats about a User, we might possibly implement more rich features that utilizes them.
 
 
