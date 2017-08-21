@@ -1,13 +1,34 @@
 # App Testing Steps
+1. user to user: 
+* login as any user (alice/alice)
+* navigate to any profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
+* click the star glyph next to bob's name to favorite him
+* navigate back to [alice's profile](https://overhub-project.herokuapp.com/project/#!/profile/alice). it will now list bob as a favorite user.
+2. user searching for list of domain objects:
+* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
+* enter something into the search bar. should be an uncommon phrase (not a, the, you, etc.) 
+* press search. posts will be filtered by query
+3. user viewing the details of matching domain objects
+* click any post that came up from step 2
+4. user viewing all domain objects related to a user
+* navigate to any user's profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
+* under "Bob's Posts", profile will list all domain objects created by bob.
+5. user views all other users related to a user
+* navigate to any user's profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
+* under "Bob's Posts", profile will list bob's favorited users.
+6. user related to domain object
+* login as any user, ie bob/bob
+* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
+* click the "create a new post" button on the left and fill in associated fields
+* alternatively, click the title of one of the posts, and then the star that appears on the right hand side
+* navigate back to [bob's profile page](https://overhub-project.herokuapp.com/project/#!/profile/bob). it will now list the post created or saved by bob. 
+7. domain object related to a domain object
+* login as any user
+* navigate to any "post page", for example [this one](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19/post/599a0066c6d88700043fbb1e)
+* fill in a comment in the text input comment field, and click submit.
+* your submitted comment is now permanently tied to the post domain object. 
+* alternatively, create a board [from the all boards page](https://overhub-project.herokuapp.com/project/#!/boards) and then create a new post for that board. these domain objects are similarly related. 
 
-
-A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
-A user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc.
-A user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc.
-A user views all domain objects related to the user, e.g., a critic sees all their movie reviews listed in their profile page, a buyer sees all orders and/or items listed in their profile page, etc.
-A user views all other users related to the user, e.g., a fan sees all their favorite football (soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.
-A user related to a domain object, e.g., a user bookmarks their favorite book, a user creates a playlist, a buyer buys a product
-A domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc.
 An admin creates a user
 An admin lists all users
 An admin edits/updates a particular user
