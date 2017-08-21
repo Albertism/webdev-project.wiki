@@ -1,9 +1,9 @@
 # App Testing Steps
 1. user to user: 
 * login as any user (alice/alice)
-* navigate to any profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob)
+* navigate to any profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob). 
 * click the star glyph next to bob's name to favorite him
-* navigate back to [alice's profile](https://overhub-project.herokuapp.com/project/#!/profile/alice). it will now list bob as a favorite user.
+* navigate back to [alice's profile](https://overhub-project.herokuapp.com/project/#!/profile/alice). it will now list bob as a favorite user. Can also click the username in top right to navigate to profile. 
 2. user searching for list of domain objects:
 * navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
 * enter something into the search bar. should be an uncommon phrase (not a, the, you, etc.) 
