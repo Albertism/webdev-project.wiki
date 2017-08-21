@@ -27,7 +27,7 @@
 * navigate to any "post page", for example [this one](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19/post/599a0066c6d88700043fbb1e)
 * fill in a comment in the text input comment field, and click submit.
 * your submitted comment is now permanently tied to the post domain object. 
-* alternatively, create a board [from the all boards page](https://overhub-project.herokuapp.com/project/#!/boards) and then create a new post for that board. these domain objects are similarly related. 
+* alternatively, as an admin user, create a board [from the all boards page](https://overhub-project.herokuapp.com/project/#!/boards) and then create a new post for that board. these domain objects are similarly related. 
 
 An admin creates a user
 An admin lists all users
