@@ -1,4 +1,5 @@
 # App Testing Steps
+[Youtube video showing API functioning](https://www.youtube.com/watch?v=4Jsb_oZVZZo)
 ### 1. user to user: 
 * login as any user (alice/alice)
 * navigate to any profile page, ie [bob](https://overhub-project.herokuapp.com/project/#!/profile/bob). 
