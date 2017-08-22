@@ -28,13 +28,22 @@
 * fill in a comment in the text input comment field, and click submit.
 * your submitted comment is now permanently tied to the post domain object. 
 * alternatively, as an admin user, create a board [from the all boards page](https://overhub-project.herokuapp.com/project/#!/boards) and then create a new post for that board. these domain objects are similarly related. 
-
-An admin creates a user
-An admin lists all users
-An admin edits/updates a particular user
-An admin removes a user
-
-## General Functions for Each User Role
-### Role 1 : Member
-### Role 2 : Coach
-### Role 3 : Admin
+### 8. An admin creates a user
+* login as an admin user (admin/admin)
+* click the "Admin" button on the right of the navbar
+* click the "Create User" button in the top right, under the navbar
+* fill in desired fields. Only "username", "password", and "confirm password" 
+* save. user is created
+### 9. An admin lists all users
+* login as an admin user (admin/admin)
+* click the "Admin" button on the right of the navbar
+* all users are displayed in a table
+### 10. An admin edits/updates a particular user
+* login as an admin user (admin/admin)
+* click the "Admin" button on the right of the navbar
+* click the pencil icon on the right side of the user you want to edit. 
+* fill in fields as desired. 
+### 11. An admin removes a user
+* login as an admin user (admin/admin)
+* click the "Admin" button on the right of the navbar
+* click the red "x" icon on the right side of the user you want to remove
