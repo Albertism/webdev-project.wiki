@@ -5,7 +5,7 @@
 * click the star glyph next to bob's name to favorite him
 * navigate back to [alice's profile](https://overhub-project.herokuapp.com/project/#!/profile/alice). it will now list bob as a favorite user. Can also click the username in top right to navigate to profile. 
 2. user searching for list of domain objects:
-* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
+* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/599b98aa5f0957000444c967)
 * enter something into the search bar. should be an uncommon phrase (not a, the, you, etc.) 
 * press search. posts will be filtered by query
 3. user viewing the details of matching domain objects
@@ -18,13 +18,13 @@
 * under "Bob's Favorite Users", profile will list bob's favorited users.
 6. user related to domain object
 * login as any user, ie bob/bob
-* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19)
+* navigate to any board page, ie [Tanks Board Page](https://overhub-project.herokuapp.com/project/#!/boards/599b98aa5f0957000444c967)
 * click the "create a new post" button on the left and fill in associated fields
 * alternatively, click the title of one of the posts, and then the star that appears on the right hand side
 * navigate back to [bob's profile page](https://overhub-project.herokuapp.com/project/#!/profile/bob). it will now list the post created or saved by bob. 
 7. domain object related to a domain object
 * login as any user
-* navigate to any "post page", for example [this one](https://overhub-project.herokuapp.com/project/#!/boards/5999ff33c6d88700043fbb19/post/599a0066c6d88700043fbb1e)
+* navigate to any "post page", for example [this one](https://overhub-project.herokuapp.com/project/#!/boards/599b98aa5f0957000444c967/post/599ba71c34425a000422305a)
 * fill in a comment in the text input comment field, and click submit.
 * your submitted comment is now permanently tied to the post domain object. 
 * alternatively, as an admin user, create a board [from the all boards page](https://overhub-project.herokuapp.com/project/#!/boards) and then create a new post for that board. these domain objects are similarly related. 
